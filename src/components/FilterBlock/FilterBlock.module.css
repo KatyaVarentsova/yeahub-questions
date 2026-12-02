@@ -1,0 +1,28 @@
+.title {
+    color: #474747;
+    margin-bottom: 10px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filterItem {
+    border: 1px solid #A3A3A3;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    background: none;
+}
+
+.activeItem {
+    border-color: #6A0BFF;
+}
+
+.filterItem:hover {
+    background: #6A0BFF;
+    color: white;
+    border-color: #6A0BFF;
+}

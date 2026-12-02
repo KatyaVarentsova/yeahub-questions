@@ -1,0 +1,12 @@
+.showAllBtn {
+    margin-top: 10px;
+    background: none;
+    border: none;
+    color: #6A0BFF;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.showAllBtn:hover {
+    text-decoration: underline;
+}

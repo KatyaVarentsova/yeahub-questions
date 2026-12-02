@@ -1,0 +1,9 @@
+.main {
+    padding: 40px 75px 40px 75px;
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: start;
+    gap: 25px;
+    flex: 1 0 auto;
+}

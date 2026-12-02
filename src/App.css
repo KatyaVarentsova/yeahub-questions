@@ -1,0 +1,17 @@
+:root {
+  --textColor: #000;
+  --yellow: #ebd96b;
+  --gray: #7f7f7f;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  color: var(--textColor);
+  background-color: #F4F4F4;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 112px;
+}

@@ -1,0 +1,92 @@
+.questionContainer {
+    width: 100%;
+    padding: 15px 20px;
+    box-shadow: 0 1px 5px -2.5px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    list-style-position: inside;
+    white-space: nowrap;
+}
+
+.questionContainer::marker {
+    color: #6A0BFF;
+    font-size: 1.5rem;
+}
+
+.questionWrapper {
+    width: 95%;
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.question {
+    position: relative;
+    font-size: 1.2rem;
+    white-space: normal;
+    width: 95%;
+}
+
+.arrowBtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.questionBody {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.badges {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+}
+
+.badge {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    background: #F8F8F8;
+    padding: 7px 10px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+.badgeIcon {
+    background: #6A0BFF;
+    padding: 2px 5px;
+    color: white;
+    border-radius: 5px;
+}
+
+.answer {
+    overflow-wrap: break-word;
+    white-space: normal;
+    color: #474747;
+    overflow-x: auto;
+}
+
+.emptyState {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 180px;
+    padding: 32px;
+
+    box-sizing: border-box;
+
+    font-family: var(--font-family);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.5;
+    text-align: center;
+    color: #474747;
+}
